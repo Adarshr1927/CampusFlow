@@ -4,14 +4,15 @@
 ![Node.js](https://img.shields.io/badge/Node.js-Express%205-339933?logo=node.js&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-Mongoose-47A248?logo=mongodb&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-v4-06B6D4?logo=tailwindcss&logoColor=white)
-![Status](https://img.shields.io/badge/Live%20Demo-Vercel-000000?logo=vercel&logoColor=white)
-![Backend](https://img.shields.io/badge/Backend-Render-46E3B7?logo=render&logoColor=white)
-![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-000000?logo=vercel&logoColor=white)](https://campus-flow-vert.vercel.app/)
+[![Backend API](https://img.shields.io/badge/Backend-Render-46E3B7?logo=render&logoColor=white)](https://campusflow-vhdg.onrender.com)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 > **An all-in-one campus operations, student life, and placement management platform built with React 19, Node.js, Express, and MongoDB.**
 
 🌐 **Live Application:** [https://campus-flow-vert.vercel.app/](https://campus-flow-vert.vercel.app/)  
-⚙️ **Backend API:** [https://campusflow-vhdg.onrender.com](https://campusflow-vhdg.onrender.com)
+⚙️ **Backend API:** [https://campusflow-vhdg.onrender.com](https://campusflow-vhdg.onrender.com)  
+*(Note: Backend is hosted on Render free tier — the first request after inactivity may take ~30 seconds to wake up.)*
 
 ---
 
@@ -118,6 +119,7 @@ CampusFlow/
 │   ├── server.js               # Express application entry point & healthcheck
 │   └── package.json
 │
+├── LICENSE
 └── README.md
 ```
 
@@ -139,12 +141,19 @@ cd ../client && npm install
 ```
 
 ### 2. Environment Configuration
-Create a `.env` file in the `server` directory:
+Copy the example environment files and configure your values:
+
+**`server/.env`** (from `server/.env.example`):
 ```env
 PORT=5000
 MONGO_URI=mongodb://127.0.0.1:27017/campusflow
-JWT_SECRET=your_jwt_secret_key
+JWT_SECRET=campusflow_dev_secret_change_in_production
 CLIENT_URL=http://localhost:5173
+```
+
+**`client/.env`** (from `client/.env.example`):
+```env
+VITE_API_URL=http://localhost:5000/api
 ```
 
 ### 3. Run Development Servers
