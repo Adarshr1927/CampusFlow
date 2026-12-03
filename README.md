@@ -4,10 +4,14 @@
 ![Node.js](https://img.shields.io/badge/Node.js-Express%205-339933?logo=node.js&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-Mongoose-47A248?logo=mongodb&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-v4-06B6D4?logo=tailwindcss&logoColor=white)
-![Status](https://img.shields.io/badge/Backend-Render-46E3B7?logo=render&logoColor=white)
+![Status](https://img.shields.io/badge/Live%20Demo-Vercel-000000?logo=vercel&logoColor=white)
+![Backend](https://img.shields.io/badge/Backend-Render-46E3B7?logo=render&logoColor=white)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 
 > **An all-in-one campus operations, student life, and placement management platform built with React 19, Node.js, Express, and MongoDB.**
+
+🌐 **Live Application:** [https://campus-flow-vert.vercel.app/](https://campus-flow-vert.vercel.app/)  
+⚙️ **Backend API:** [https://campusflow-vhdg.onrender.com](https://campusflow-vhdg.onrender.com)
 
 ---
 
@@ -77,7 +81,7 @@ Beyond managing placement drives and interviews, CampusFlow serves as a daily hu
 | **Frontend** | React 19, Vite, Tailwind CSS v4, Framer Motion, React Router v7, Lucide Icons, Recharts, React Hot Toast, Axios |
 | **Backend** | Node.js, Express.js (v5), MongoDB, Mongoose ODM, JWT (JSON Web Tokens), Multer (File Uploads), Cookie Parser, Bcrypt.js |
 | **Design System** | Custom Warm Pastel System (`#faf6f0`), Plus Jakarta Sans, Inter, JetBrains Mono |
-| **Hosting & Cloud** | **Vercel** (Frontend SPA), **Render** (Backend API — `https://campusflow-vhdg.onrender.com`), & **MongoDB Atlas** |
+| **Hosting & Cloud** | **Vercel** ([Frontend SPA](https://campus-flow-vert.vercel.app/)), **Render** ([Backend API](https://campusflow-vhdg.onrender.com)), & **MongoDB Atlas** |
 
 ---
 
@@ -152,8 +156,8 @@ npm run dev
 npm run dev
 ```
 
-- **Frontend**: `http://localhost:5173`
-- **Backend API**: `http://localhost:5000` (Production API: `https://campusflow-vhdg.onrender.com`)
+- **Frontend**: `http://localhost:5173` (Live: `https://campus-flow-vert.vercel.app/`)
+- **Backend API**: `http://localhost:5000` (Live: `https://campusflow-vhdg.onrender.com`)
 
 ---
 
