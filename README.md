@@ -1,5 +1,11 @@
 # CampusFlow 🎓
 
+![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-Express%205-339933?logo=node.js&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-Mongoose-47A248?logo=mongodb&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-v4-06B6D4?logo=tailwindcss&logoColor=white)
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+
 > **A modern, full-stack campus placement and student operations platform built with React 19, Node.js, Express, and MongoDB.**
 
 CampusFlow streamlines collegiate placement drives, eligibility cutoff screening, student resume vaults, online practice assessments, drive-specific Q&A noticeboards, grievance redressal, campus events, and lost & found management into a single cohesive web application.
@@ -84,7 +90,7 @@ CampusFlow/
 ### 1. Clone & Install
 ```bash
 # Clone the repository
-git clone https://github.com/Shruti2709/CampusFlow.git
+git clone https://github.com/Adarshr1927/CampusFlow.git
 cd CampusFlow
 
 # Install Server Dependencies
