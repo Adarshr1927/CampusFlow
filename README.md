@@ -4,41 +4,69 @@
 ![Node.js](https://img.shields.io/badge/Node.js-Express%205-339933?logo=node.js&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-Mongoose-47A248?logo=mongodb&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-v4-06B6D4?logo=tailwindcss&logoColor=white)
+![Status](https://img.shields.io/badge/Backend-Render-46E3B7?logo=render&logoColor=white)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 
-> **A modern, full-stack campus placement and student operations platform built with React 19, Node.js, Express, and MongoDB.**
+> **An all-in-one campus operations, student life, and placement management platform built with React 19, Node.js, Express, and MongoDB.**
 
-CampusFlow streamlines collegiate placement drives, eligibility cutoff screening, student resume vaults, online practice assessments, drive-specific Q&A noticeboards, grievance redressal, campus events, and lost & found management into a single cohesive web application.
+---
+
+## 📖 About the Project
+
+Universities often rely on disconnected WhatsApp groups, Google Forms, email threads, and spreadsheets to manage everyday campus life alongside placement drives. **CampusFlow** unifies **campus operations, student support, academic readiness, and recruitment workflows** into a single role-based web application.
+
+Beyond managing placement drives and interviews, CampusFlow serves as a daily hub for campus operations — letting students file and track hostel/academic grievances, discover and RSVP to campus events and hackathons, report and recover lost items, practice timed mock assessments, and maintain a verified academic and resume vault.
+
+### 👥 Role-Based Portals
+| Role | Capabilities |
+|---|---|
+| **Student** | Personalized dashboard, academic profile & PDF resume vault, 1-click drive applications, mock OA practice, event RSVPs, grievance ticketing, and lost & found reporting |
+| **Campus / TPO Admin** | Full campus oversight, company & drive publishing, candidate verification, interview scheduling, grievance resolution, event & lost-item administration, and 1-click CSV analytics export |
+| **Recruiter** | Company & drive management, candidate shortlisting, applicant review, and multi-round interview scheduling |
 
 ---
 
 ## 🌟 Core Modules & Features
 
-### 💼 1. Placement Drives & Cutoff Engine
-- **Automated Eligibility Verification**: Automatically compares student CGPA, department, and active backlog limits against company criteria before permitting applications.
-- **Drive Q&A Discussion Boards**: Integrated noticeboard under each drive where students can ask questions about syllabus, test patterns, or venue details, and TPO admins can pin official replies.
-- **Multi-Round Status Tracking**: Tracks candidates across Online Assessment (OA), Technical Round 1, Technical Round 2, and Final HR rounds.
+### 🏫 Campus Operations & Student Life
 
-### 📝 2. Mock Online Assessment (OA) Practice Portal
-- **Timed Practice Tests**: Built-in test interface covering Core Data Structures & Algorithms, DBMS & SQL, and Quantitative Aptitude.
-- **Instant Scorecards & Solutions**: Real-time grading with detailed answer explanations and accuracy breakdowns to help students prepare for actual recruitment drives.
+#### 🛡️ 1. Student Grievance Redressal Desk
+- **Categorized Support Tickets**: Students file confidential tickets under Hostel, Academics, Infrastructure, or Placement disputes.
+- **Transparent Lifecycle**: Real-time status progression (`Open` → `In Progress` → `Resolved`) with administrative resolution notes.
 
-### 📄 3. Student Profile & Document Vault
-- **Academic Credentials**: Maintain verified branch, semester CGPA, and technical skill tags.
-- **Direct PDF Uploads**: Secure storage for official student resumes and portfolio dossiers for instant 1-click applications.
+#### 📅 2. Campus Events & Hackathons Hub
+- **Centralized Events Registry**: Publish placement orientation talks, technical workshops, hackathons, and guest lectures with venue, date, and time blocks.
+- **1-Click RSVP**: Students can bookmark and track upcoming campus activities.
+
+#### 🔍 3. Campus Lost & Found
+- **Asset Recovery Board**: Report misplaced items (calculators, ID cards, keys, electronics) with last-seen locations and descriptions.
+- **Claim Tracking**: Mark items as recovered once verified and returned at campus security desks.
+
+#### 📄 4. Student Profile & Document Vault
+- **Academic Records**: Maintain verified branch, semester CGPA, contact details, and technical skill tags.
+- **PDF Resume Vault**: Secure Multer-backed storage for student resumes and portfolios used for instant 1-click applications.
 - **Profile Readiness Meter**: Visual checklist tracking profile completeness.
 
-### 📊 4. Placement Analytics & Report Export
-- **1-Click CSV Export**: Downloadable `.csv` spreadsheets of registered candidates, department breakdowns, and placement statuses for university accreditation (NAAC/NBA).
-- **Interactive KPI Dashboards**: Recharts visualizations of cohort placement rates, active recruiting partners, and scheduled interviews.
+#### 📝 5. Mock Online Assessment (OA) Practice Portal
+- **Timed Practice Tests**: Built-in assessment engine covering Data Structures & Algorithms, DBMS & SQL, and Quantitative Aptitude.
+- **Instant Scorecards & Explanations**: Real-time grading with accuracy breakdowns and detailed answer solutions.
 
-### 🛡️ 5. Student Grievance Redressal Cell
-- **Categorized Support Desks**: Students file confidential tickets under Hostel, Academics, Infrastructure, or Placement disputes.
-- **Status Lifecycle**: Real-time progression tracking (`Open` → `In Progress` → `Resolved`) with administrative resolution notes.
+---
 
-### 📅 6. Campus Events & Lost & Found Hub
-- **Events Registry**: Schedule placement orientation talks, hackathons, and guest lectures with date blocks and 1-click RSVP bookmarking.
-- **Campus Lost & Found**: Report misplaced belongings with last-seen locations and claim items returned to security desks.
+### 💼 Recruitment & Placement Automation
+
+#### 🎯 6. Placement Drives & Automated Cutoff Engine
+- **Eligibility Verification**: Automatically validates student CGPA, department, and active backlog limits against company criteria before permitting applications.
+- **Drive Q&A Noticeboard**: Dedicated discussion thread on every drive where students ask about syllabus, test patterns, or venues, and admins pin official responses.
+- **Multi-Round Tracking**: Track candidates across Online Assessment (OA), Technical Rounds, and Final HR interviews.
+
+#### 🏢 7. Company Directory & Interview Scheduler
+- **Partner Management**: Maintain recruiting partner profiles, roles, and package details.
+- **Interview Coordination**: Schedule and track upcoming candidate interviews across rounds.
+
+#### 📊 8. Analytics & NAAC/NBA Report Export
+- **Interactive KPI Dashboards**: Recharts visualizations tracking cohort placement rates, branch-wise statistics, active recruiters, and scheduled interviews.
+- **1-Click CSV Export**: Downloadable `.csv` reports of registered students, branch breakdowns, and placement statuses for institutional reporting.
 
 ---
 
@@ -49,35 +77,41 @@ CampusFlow streamlines collegiate placement drives, eligibility cutoff screening
 | **Frontend** | React 19, Vite, Tailwind CSS v4, Framer Motion, React Router v7, Lucide Icons, Recharts, React Hot Toast, Axios |
 | **Backend** | Node.js, Express.js (v5), MongoDB, Mongoose ODM, JWT (JSON Web Tokens), Multer (File Uploads), Cookie Parser, Bcrypt.js |
 | **Design System** | Custom Warm Pastel System (`#faf6f0`), Plus Jakarta Sans, Inter, JetBrains Mono |
-| **Hosting & Cloud** | **Vercel** (Frontend SPA) & **Railway** (Backend API & MongoDB Atlas) |
+| **Hosting & Cloud** | **Vercel** (Frontend SPA), **Render** (Backend API — `https://campusflow-vhdg.onrender.com`), & **MongoDB Atlas** |
 
 ---
 
 ## 📁 Project Architecture
 
-```
+```text
 CampusFlow/
 ├── client/                     # Frontend Vite + React 19 SPA
 │   ├── src/
 │   │   ├── api/                # Axios instance & base config
 │   │   ├── components/         # Modals, dashboards, and landing components
+│   │   │   ├── company/        # Company modals
 │   │   │   ├── dashboard/      # Topbar, KPI stat cards, charts
 │   │   │   ├── drive/          # Drive modals & DriveQABoard
-│   │   │   └── landing/        # Pastel hero, bento modules, FAQ, footer
-│   │   ├── context/            # Authentication & application context
-│   │   ├── pages/              # Dashboards, Drives, Assessments, Grievances, etc.
-│   │   ├── routes/             # Protected routes & AppRoutes
+│   │   │   ├── event/          # Event creation modals
+│   │   │   ├── interview/      # Interview scheduling modals
+│   │   │   ├── landing/        # Pastel hero, modules overview, features, footer
+│   │   │   └── student/        # Student management modals
+│   │   ├── context/            # Authentication & dashboard context
+│   │   ├── layouts/            # Authenticated AppLayout
+│   │   ├── pages/              # Dashboards, Drives, Assessments, Grievances, Events, Lost & Found
+│   │   ├── routes/             # Protected role routes & AppRoutes
 │   │   └── services/           # API service modules
 │   ├── vercel.json             # Vercel SPA routing rewrites
 │   └── package.json
 │
 ├── server/                     # Backend Express REST API
+│   ├── config/                 # MongoDB connection setup
 │   ├── controllers/            # Route business logic
-│   ├── middleware/             # JWT authentication & role middlewares
-│   ├── models/                 # Mongoose schemas (User, Student, Drive, Assessment, etc.)
-│   ├── routes/                 # API endpoint routers
+│   ├── middleware/             # JWT authentication, role guards & Multer uploads
+│   ├── models/                 # Mongoose schemas (User, StudentProfile, PlacementDrive, Company, Interview, Assessment, Event, Complaint, LostFoundItem, DriveQuestion)
+│   ├── routes/                 # API endpoint routers & CSV report exports
 │   ├── uploads/                # Storage directory for student PDF resumes
-│   ├── server.js               # Express application entry point
+│   ├── server.js               # Express application entry point & healthcheck
 │   └── package.json
 │
 └── README.md
@@ -119,7 +153,7 @@ npm run dev
 ```
 
 - **Frontend**: `http://localhost:5173`
-- **Backend API**: `http://localhost:5000`
+- **Backend API**: `http://localhost:5000` (Production API: `https://campusflow-vhdg.onrender.com`)
 
 ---
 
@@ -127,12 +161,11 @@ npm run dev
 
 | Role | Email | Password | Scope |
 |---|---|---|---|
-| **Student** | `student@campus.edu` | `password123` | Drive applications, OA practice, profile vault, grievances |
-| **TPO Admin** | `admin@campus.edu` | `admin123` | Drive publishing, candidate verification, reports CSV export |
+| **Student** | `student@campus.edu` | `password123` | Drive applications, OA practice, profile vault, events, grievances, lost & found |
+| **TPO Admin** | `admin@campus.edu` | `admin123` | Drive publishing, candidate verification, grievance resolution, reports CSV export |
 | **Recruiter** | `recruiter@google.com` | `password123` | Candidate shortlisting, interview slot scheduling |
 
 ---
 
 ## 📜 License
 This project is open source and available under the [MIT License](LICENSE).
-
